@@ -2,12 +2,12 @@
   "name": "with-storybook-styled-jsx-scss",
   "version": "0.1.0",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "type-check": "tsc",
     "storybook": "start-storybook -p 6006 --no-dll",
-    "build-storybook": "build-storybook --no-dll"
+    "build-storybook": "node init && build-storybook --no-dll"
   },
   "dependencies": {
     "next": "^10.0.0",

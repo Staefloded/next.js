@@ -47,4 +47,4 @@ module.exports = withCSS(
       return 'custom-buildid'
     },
   })
-)
+);

@@ -5,4 +5,4 @@ const withTM = require('next-transpile-modules')([
   '@patternfly/react-styles',
 ])
 
-module.exports = withTM({})
+module.exports = withTM({});
