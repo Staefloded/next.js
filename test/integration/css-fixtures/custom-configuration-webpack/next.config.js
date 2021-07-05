@@ -24,13 +24,4 @@ module.exports = {
     return config
   },
   future: { strictPostcssConfiguration: true },
-}
-
-function modifyLoaderConfig(rules, regexes, cb) {
-  rules.forEach((rule) => {
-    if (rule.oneOf) return modifyLoaderConfig(rule.oneOf, regexes, cb)
-    regexes.forEach((regex) => {
-      if (rule.test && rule.test.toString() === regex.toString()) cb(rule)
-    })
-  })
-}
+};

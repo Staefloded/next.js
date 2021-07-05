@@ -2,9 +2,9 @@
   "name": "custom-server-typescript",
   "version": "1.0.0",
   "scripts": {
-    "dev": "nodemon",
-    "build": "next build && tsc --project tsconfig.server.json",
-    "start": "cross-env NODE_ENV=production node dist/index.js"
+    "dev": "node init && nodemon",
+    "build": "node init && next build && tsc --project tsconfig.server.json",
+    "start": "node init && cross-env NODE_ENV=production node dist/index.js"
   },
   "dependencies": {
     "cross-env": "^7.0.2",

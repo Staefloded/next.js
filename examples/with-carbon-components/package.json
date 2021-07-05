@@ -4,9 +4,9 @@
   "description": "An example of Nextjs setup with carbon-components-react from IBM",
   "main": "index.js",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "license": "MIT",
   "dependencies": {

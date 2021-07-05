@@ -7,4 +7,4 @@ module.exports = {
       prefix: 'xyz',
     }),
   ],
-}
+};

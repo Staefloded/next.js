@@ -11,4 +11,4 @@ module.exports = withCSS({
     cfg.devtool = 'source-map'
     return cfg
   },
-})
+});
