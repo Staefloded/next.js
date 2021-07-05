@@ -7,4 +7,4 @@ module.exports = {
   globalTeardown: '<rootDir>/jest-global-teardown.js',
   setupFilesAfterEnv: ['<rootDir>/jest-setup-after-env.js'],
   testEnvironment: '<rootDir>/jest-environment.js',
-}
+};

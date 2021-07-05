@@ -1,9 +1,9 @@
 {
   "name": "with-segment-analytics",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "@segment/snippet": "^4.0.1",

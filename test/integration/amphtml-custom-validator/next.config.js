@@ -4,4 +4,4 @@ module.exports = {
       validator: 'https://cdn.ampproject.org/v0/validator.js',
     },
   },
-}
+};

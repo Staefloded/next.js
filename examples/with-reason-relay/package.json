@@ -3,10 +3,10 @@
   "version": "3.0.4",
   "description": "Example of Next.js with Relay Modern SSR",
   "scripts": {
-    "dev": "next",
-    "build": "bsb -make-world",
+    "dev": "node init && next",
+    "build": "node init && bsb -make-world",
     "next": "next",
-    "start": "next start",
+    "start": "node init && next start",
     "relay": "reason-relay-compiler",
     "schema": "graphql get-schema -e dev"
   },

@@ -1,9 +1,9 @@
 {
   "name": "with-clerk",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "@clerk/clerk-react": "1.7.0",

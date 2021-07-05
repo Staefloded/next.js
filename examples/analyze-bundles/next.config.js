@@ -6,4 +6,4 @@ const nextConfig = {
   // any configs you need
 }
 
-module.exports = withBundleAnalyzer(nextConfig)
+module.exports = withBundleAnalyzer(nextConfig);

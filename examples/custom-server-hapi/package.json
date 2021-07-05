@@ -2,9 +2,9 @@
   "name": "custom-server-hapi",
   "version": "1.0.0",
   "scripts": {
-    "dev": "node server.js",
-    "build": "next build",
-    "start": "cross-env NODE_ENV=production node server.js"
+    "dev": "node init && node server.js",
+    "build": "node init && next build",
+    "start": "node init && cross-env NODE_ENV=production node server.js"
   },
   "dependencies": {
     "@hapi/hapi": "^18.3.1",

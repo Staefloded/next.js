@@ -2,9 +2,9 @@
   "name": "with-react-toolbox",
   "version": "0.0.1",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "toolbox": "react-toolbox-themr"
   },
   "dependencies": {

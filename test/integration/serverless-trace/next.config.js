@@ -6,4 +6,4 @@ module.exports = {
   },
   // make sure error isn't thrown from empty publicRuntimeConfig
   publicRuntimeConfig: {},
-}
+};

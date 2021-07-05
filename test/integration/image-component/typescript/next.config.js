@@ -3,4 +3,4 @@ module.exports = {
     domains: ['via.placeholder.com'],
     // disableStaticImages: true,
   },
-}
+};
